@@ -1,5 +1,7 @@
 # Scenes and markers
 
+> This archived version is kept for old links. [Read the current guide](https://github.com/spectronomy/CueLib/blob/main/docs/scenes.md).
+
 A scene is a structure file with markers in it. The markers are entities (armor stands, usually) with a name that
 says what they are. CueLib reads them, takes them out, and builds the rest.
 

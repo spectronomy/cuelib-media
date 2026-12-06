@@ -1,5 +1,7 @@
 # Cutscenes
 
+> This archived version is kept for old links. [Read the current guide](https://github.com/spectronomy/CueLib/blob/main/docs/cutscenes.md).
+
 A cutscene is a JSON file in a mod or datapack, at `data/<namespace>/cuelib/cutscene/<path>.json`. It's read fresh
 every time it plays, so after `/reload` the edited file is the one that runs.
 

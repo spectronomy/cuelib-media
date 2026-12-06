@@ -1,5 +1,7 @@
 # Camera
 
+> This archived version is kept for old links. [Read the current guide](https://github.com/spectronomy/CueLib/blob/main/docs/camera.md).
+
 ## Shots
 
 A `Shot` is what the camera does. All the poses are in world coordinates. `scene.cameraPose("main")` gives one of

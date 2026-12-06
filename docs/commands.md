@@ -1,5 +1,7 @@
 # Commands
 
+> This archived version is kept for old links. [Read the current guide](https://github.com/spectronomy/CueLib/blob/main/docs/commands.md).
+
 All of them are under `/cuelib` and need permission level 2 (operators).
 
 ## Building a scene

@@ -1,5 +1,7 @@
 # Lobbies
 
+> This archived version is kept for old links. [Read the current guide](https://github.com/spectronomy/CueLib/blob/main/docs/lobby.md).
+
 A lobby is a scene where players sit while they wait, with a menu over it. Here's how the pieces fit.
 
 ## Server
